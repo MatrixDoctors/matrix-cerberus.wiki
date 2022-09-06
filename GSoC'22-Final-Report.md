@@ -2,6 +2,8 @@ As all good things come to an end, the end of Google Summer of Code 2022 has fin
 
 The entire codebase is present in this repository and the final changes can be available in this branch.
 
+## Summary
+
 A brief summary of what I did so far:
 - Frontend login page which uses OpenID tokens for authentication
 - External URL invites for a room.
