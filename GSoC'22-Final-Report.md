@@ -18,3 +18,6 @@ Things that are still yet to be done:
 - Support for admin panel as a widget in rooms.
 - Offer accounts on a homserver with token authenticated registration based on the third-party conditions.
 - Full test coverage for both frontend and backend.
+
+## Want to give this a try?
+Check out the installation procedure [here](https://matrixdoctors.github.io/matrix-cerberus/setup.html)
