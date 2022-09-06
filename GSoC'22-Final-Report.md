@@ -12,7 +12,7 @@ A brief summary of what I did so far:
 - Support for GitHub and Patreon.
 - Tests for Frontend Login and Backend.
 
-If you want to know more details about each stage, you can check out my [GSoC blog](https://kuries-gsoc.blogspot.com/) where I've documented my entire journey during the 2022 summer.
+If you want to know more details about each stage, you can check out the [GSoC blog](https://kuries-gsoc.blogspot.com/) where I've documented my entire journey during the 2022 summer.
 
 Things that are still yet to be done:
 - Support for admin panel as a widget in rooms.
