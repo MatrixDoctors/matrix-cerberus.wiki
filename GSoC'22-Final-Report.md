@@ -1,6 +1,6 @@
 As all good things come to an end, the end of Google Summer of Code 2022 has finally come. I have managed to finish most of the tasks that I've set out to do. I really enjoyed working on the project this summer and I would like to thank my mentors @Cadair and @Half-Shot for constantly supporting me and guiding me in the right direction.
 
-The entire codebase is present in this repository and the final changes can be available in this branch.
+The entire codebase is present in this repository and the final changes can be available in this [branch](https://github.com/MatrixDoctors/matrix-cerberus/tree/gsoc-final).
 
 ## Summary
 
