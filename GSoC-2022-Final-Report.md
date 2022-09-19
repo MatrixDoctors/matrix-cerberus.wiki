@@ -22,4 +22,4 @@ Things that are still yet to be done:
 - Full test coverage for both frontend and backend.
 
 ## Want to give this a try?
-Check out the installation procedure [here](https://matrixdoctors.github.io/matrix-cerberus/setup.html)
+Check out the installation procedure and usage [here](https://matrixdoctors.github.io/matrix-cerberus)
